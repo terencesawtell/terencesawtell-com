@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
+"scripts": {
   "dev": "eleventy --serve",
-  "build": "eleventy"
+  "build": "eleventy",
+  "deploy": "eleventy && rsync -avz --delete ./_site/ sawtellhouse@sawtells-mac-mini:/Users/sawtellhouse/srv/apps/terencesawtell-com/build/"
 },
   "keywords": [],
   "author": "",
